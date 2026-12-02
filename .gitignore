@@ -223,3 +223,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local APA report drafts and template
+/module_summary_draft.docx
+/apa-7-template-word-doc.docx
