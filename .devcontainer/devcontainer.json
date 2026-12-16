@@ -1,0 +1,6 @@
+{
+  "name": "Udacity • AI Programming Foundations",
+  "image": "ghcr.io/robertishimurasousa/dev-python-data-science:latest",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "waitFor": "postCreateCommand"
+}
