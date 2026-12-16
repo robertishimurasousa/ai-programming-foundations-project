@@ -1,0 +1,12 @@
+{
+  "name": "Udacity • AI Programming Foundations",
+  "dockerComposeFile": "compose.yaml",
+  "service": "ai-programming-foundations-project",
+  "runServices": [
+    "ai-programming-foundations-project"
+  ],
+  "shutdownAction": "none",
+  "workspaceFolder": "/workspaces/ai-programming-foundations-project",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "waitFor": "postCreateCommand"
+}

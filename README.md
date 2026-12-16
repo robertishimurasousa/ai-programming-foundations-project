@@ -8,6 +8,14 @@ The notebook uses the [red Vinho Verde subset of UCI Wine Quality](https://archi
 
 ## Run the notebook
 
+### VS Code Dev Container
+
+With Docker running and the Dev Containers extension installed, open this repository in VS Code and run **Dev Containers: Reopen in Container**. Setup installs the dependencies and registers the **AI Programming Foundations (Python 3.12)** kernel. Open `data_workflow.ipynb`, select that kernel and run all cells.
+
+Run `python -m unittest discover -s tests -v` in the container terminal to check the workflow. After changing `requirements.txt`, run `bash .devcontainer/setup.sh` and restart the kernel.
+
+### Local virtual environment
+
 Use Python 3.12 and a fresh virtual environment. From the repository directory, run:
 
 ```sh
